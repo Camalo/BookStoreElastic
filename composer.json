@@ -15,7 +15,12 @@
     ],
     "require": {
         "php": ">=8.4",
-        "elasticsearch/elasticsearch": "^8.0",
+        "elasticsearch/elasticsearch": "8.0",
         "symfony/console": "^7.3"
+    },
+    "config": {
+        "allow-plugins": {
+            "php-http/discovery": true
+        }
     }
 }
